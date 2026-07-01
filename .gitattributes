@@ -1,0 +1,21 @@
+# Normalize line endings: store text as LF in the repo, check out native.
+# Prevents CRLF/LF churn across Windows/macOS/Linux contributors.
+* text=auto
+
+# Scripts stay LF even on Windows checkouts.
+*.py text eol=lf
+*.sh text eol=lf
+
+# Markdown/config are text.
+*.md text
+*.json text
+*.css text
+*.scss text
+
+# Binary assets — never touch line endings.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.pdf binary
