@@ -1,0 +1,35 @@
+# Figma Design Factory — ignore per-run material, keep the scaffolding.
+# The factory is a reusable template; actual sources and run outputs are
+# per-run and should not be committed (may be large or client-confidential).
+
+# --- Per-run source material (keep only placeholders) ---
+sources/screenshots/*
+sources/codebase/*
+!sources/screenshots/.gitkeep
+!sources/screenshots/README.txt
+!sources/codebase/.gitkeep
+!sources/codebase/README.txt
+
+# --- Archived runs (keep the folder, not its contents) ---
+runs/*
+!runs/.gitkeep
+
+# --- Stage outputs (regenerated each run; keep templates + placeholders) ---
+stages/*/output/*
+!stages/*/output/.gitkeep
+!stages/*/output/*.template.md
+
+# --- Secrets (never commit; tokens live in the MCP client, not here) ---
+*.env
+.env*
+*.pem
+*.key
+*token*
+*secret*
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/
+*.pyc
